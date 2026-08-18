@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SQL 
+
+NOTE: Table IBM created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SGPLOT data=IBM
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: DATA returnIBM
+
+
+NOTE: Read 100 rows from IBM.
+NOTE: Wrote returnIBM (99 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=returnIBM
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC UNIVARIATE
+NOTE: PROC UNIVARIATE

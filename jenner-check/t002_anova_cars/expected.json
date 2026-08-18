@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T18:32:00Z",
+  "_captured_run_id": "r_b55f51fe3af34eb6874468a9d0508a61",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table AnovaData created.",
+    "NOTE: PROC ANOVA data=AnovaData",
+    "NOTE: PROC ANOVA: 100 observations, 2 effects analyzed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

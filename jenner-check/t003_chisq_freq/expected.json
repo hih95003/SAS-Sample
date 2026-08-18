@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T18:34:00Z",
+  "_captured_run_id": "r_9a8c8fe76345431aa20dc5faaa5f7394",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Prod_Area created.",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

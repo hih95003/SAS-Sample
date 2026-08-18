@@ -1,0 +1,26 @@
+                         The TTEST Procedure                          
+                     Variable:  Height in inches                      
+
+Gender             N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+F                  9   58.9000    4.4936    1.4979   52.5000   64.0000
+M                 10   63.5000    4.7218    1.4932   55.8000   70.5000
+Diff (1-2)             -4.6000                                        
+
+Gender      Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+F                 55.4459   58.9000        62.3541            3.0352    4.4936            8.6087
+M                 60.1222   63.5000        66.8778            3.2478    4.7218            8.6202
+Diff (1-2)        -9.0746   -4.6000        -0.1254            3.4637    4.6158            6.9198
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            17     -2.17    0.0446
+Satterthwaite  Unequal        16.9     -2.17    0.0441
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.10    0.8996
+

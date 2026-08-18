@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ttest_class",
+  "source_file": "t-test",
+  "source_blob_sha": "080a424f5f380dd6d7bc70cf8708319f3a2f3266",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's t-test snippet: PROC SQL splits sashelp.class into Male/Female subsets by Sex, unions them back into 'combined', then PROC TTEST compares Height by Sex. Dropped the source's intermediate 'data combine; merge Male Female; by Sex;' step -- with each side holding only one Sex value it produces no real one-to-one match-merge and nothing downstream reads its output; the script's actual analysis runs on the union-all 'combined' table, which is preserved unchanged. Added DATA= on the TTEST statement."
+}

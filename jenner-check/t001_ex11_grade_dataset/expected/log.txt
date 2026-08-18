@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ex11
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote ex11 (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Example ex11.
+NOTE: PROC PRINT data=ex11
+
+NOTE: PROC PRINT completed: 12 observations printed, 7 variables
+NOTE: Option TITLE changed to Sorted by the grade.
+NOTE: PROC SORT data=ex11
+
+NOTE: Read 12 rows from ex11.
+NOTE: Wrote ex11 (12 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=ex11
+
+NOTE: PROC PRINT completed: 12 observations printed, 7 variables
+NOTE: Option TITLE changed to Math1 score summary.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,7 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SQL 
+
+NOTE: Table Prod_Area created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_health_survey_appendixd",
+  "source_file": "AppedixD.sas",
+  "source_blob_sha": "46bd906a71b3b48fc1b1bfd9ac39581ca6e6c79c",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's Appendix D: builds the health and survey datasets used throughout the workbook's other chapters entirely from inline cards data, defines PROC FORMAT catalogs (gender/smoking/satisfaction/career codes), applies labels and formats, and prints both. Original source is Shift-JIS encoded with Japanese comments, labels, and prefecture names (Tokyo/Saitama/Chiba/etc.) -- transliterated the label text and area values to English for portability. Swapped the source's 'yen.' format (a Japan-locale SAS format not guaranteed to be registered) for the standard 'dollar8.' format on the money value; the underlying comma-informat parsing and PROC FORMAT/PROC PRINT logic is unchanged."
+}
