@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_chisq_freq",
+  "source_file": "Chi_Square_Test",
+  "source_blob_sha": "4bccc7f7995dd972abbf0eb5ead88e836c1c5122",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's Chi_Square_Test snippet: PROC SQL extracts Origin/Type from sashelp.cars, then PROC FREQ cross-tabulates Origin*Type with the CHISQ option. Added an explicit DATA= on the FREQ statement; otherwise unchanged and already self-contained via sashelp.cars."
+}

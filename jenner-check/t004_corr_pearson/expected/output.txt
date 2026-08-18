@@ -1,0 +1,31 @@
+                    The CORR Procedure
+             2 Variables:    Invoice price   Engine size (liters)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Invoice price              100  26476.29000  7235.71135  2647629.00000  17472.00000  51187.00000
+Engine size (liters)       100      2.86400     0.62853      286.40000      1.90000      4.80000
+   Pearson Correlation Coefficients, N = 100
+          Prob > |r| under H0: Rho=0
+             Invoice  EngineSize
+--------  --------  --------
+Invoice    1.00000   0.57447
+              .       <.0001
+EngineSize   0.57447   1.00000
+            <.0001      .
+   Spearman Correlation Coefficients, N = 100
+          Prob > |r| under H0: Rho=0
+             Invoice  EngineSize
+--------  --------  --------
+Invoice    1.00000   0.49580
+              .       <.0001
+EngineSize   0.49580   1.00000
+            <.0001      .
+   Kendall Tau b Correlation Coefficients, N = 100
+          Prob > |tau| under H0: Tau=0
+             Invoice  EngineSize
+--------  --------  --------
+Invoice    1.00000   0.32177
+              .       <.0001
+EngineSize   0.32177   1.00000
+            <.0001      .

@@ -1,0 +1,24 @@
+
+              The ANOVA Procedure               
+            Class Level Information             
+
+Class       Levels  Values                      
+--------  --------  ----------------------------
+type             5  SUV Sedan Sports Truck Wagon
+origin           3  Asia Europe USA             
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+Dependent Variable: invoice Invoice price
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+type                     4 3798785860.2074  949696465.0519      65.11     0.0000
+origin                   2   27942359.7428   13971179.8714       0.96     0.3875
+Error                   93 1356468136.6398   14585678.8886          .          .
+Corrected Total         99 5183196356.5900                          .          .
+
+R-Square: 0.7383  Root MSE: 3819.1202  Mean: 26476.2900
+
+

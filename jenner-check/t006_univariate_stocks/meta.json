@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_stocks",
+  "source_file": "Univariate Analysis",
+  "source_blob_sha": "ff465bc08ce50b91618ea3bbb6edcb3ef561d743",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's stock-return snippet: pulls IBM daily closes from sashelp.stocks, plots the series, computes a daily log return, then runs PROC UNIVARIATE with a histogram and a Q-Q plot. Two changes from source: (1) the source computed the lagged difference inside PROC SQL as 'log(close(1))-log(close)', which is not valid SAS -- SQL has no positional row-lag operator -- so this uses the documented DATA step LAG function instead; (2) the source named the computed column 'return', which is legal per the SAS 9.4 naming rules (RETURN is not a reserved variable name) but currently trips a Jenner parser bug (assignment to a variable literally named 'return' is rejected as 'Unexpected token: Eq, expected Semi') -- renamed to 'log_return' here so the bundle exercises the intended statistics rather than the parser bug; filed separately as a Jenner regression test."
+}

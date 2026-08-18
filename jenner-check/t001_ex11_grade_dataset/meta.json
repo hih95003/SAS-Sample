@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ex11_grade_dataset",
+  "source_file": "Ch1.sas",
+  "source_blob_sha": "7178adf48cf529c192f02d00fd6b30ddc3b2b670",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Opening data step of the repo's Ch1.sas SAS-programming workbook: builds the ex11 student-grade dataset from inline cards data, sorts and prints it, then runs PROC MEANS by gender. Original file is Shift-JIS encoded with Japanese labels/comments; transliterated to English labels and dropped the Windows-only PROC GCHART / Excel-import sections later in the file so the bundle is self-contained. Added an explicit RUN; between PROC SORT and the following PROC PRINT (missing in the source, which relied on step boundary inference)."
+}

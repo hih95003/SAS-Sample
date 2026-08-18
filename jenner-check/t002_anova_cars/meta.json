@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_anova_cars",
+  "source_file": "ANOVA",
+  "source_blob_sha": "3a66e357623a1356b305fe9f4f99f1c9035547cd",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's ANOVA snippet: PROC SQL pulls invoice/type/origin from the built-in sashelp.cars table, then PROC ANOVA models invoice by type and origin. Added an explicit DATA= on the ANOVA statement (source relied on implicit most-recent-dataset) and a trailing QUIT; no other changes; already self-contained via sashelp.cars."
+}

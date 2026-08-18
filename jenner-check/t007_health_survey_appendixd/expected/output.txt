@@ -1,0 +1,62 @@
+                                                      health data
+
+
+  Obs    id  Age  Gender  Height  Weight  Sleep hours  Smoking history  Cigarettes per day
+-----  ----  ---  ------  ------  ------  -----------  ---------------  ------------------
+    1  s001   20  Female     162      50            7       Non-smoker                   0
+    2  s002   20    Male       .       .            7       Non-smoker                   0
+    3  s003   20    Male     178      74            4           Smoker                  10
+    4  s004   20  Female     165      66            5           Smoker                   5
+    5  s005   20    Male     173      85            8           Smoker                   7
+    6  s006   21  Female     170      65            8       Non-smoker                   0
+    7  s007   21    Male     180      78            5           Smoker                   5
+    8  s008   23    Male     181      75            7           Smoker                   3
+    9  s009   23  Female     166      54            6       Non-smoker                   0
+   10  s010   20    Male     175      59            8       Non-smoker                   0
+   11  s011   21    Male     174      65            8       Non-smoker                   7
+   12  s012   21  Female     155      47            6           Smoker                   5
+   13  s013   21    Male     166      57            8           Smoker                   3
+   14  s014   20  Female       .       .            6       Non-smoker                   0
+   15  s015   23    Male     165      60            6           Smoker                  10
+   16  k021   20    Male       .      75            8       Non-smoker                   0
+   17  k022   21    Male     167      68            9       Non-smoker                   0
+   18  k023   21  Female     160      50            7       Non-smoker                   0
+   19  k024   23    Male     170      78            6           Smoker                   3
+   20  b025   25    Male     171      45            5           Smoker                  15
+   21  k026   22  Female     159      53            6           Smoker                   5
+   22  s103   41    Male     172      80            5           Smoker                  40
+   23  s104   29    Male     177      69            7       Non-smoker                   0
+   24  s105   30    Male     166      58            5           Smoker                  20
+   25  s106   31    Male     169      57            6           Smoker                  30
+
+                                                     student survey
+
+
+  Obs  Student ID      Area  Commute time  Allowance      Satisfaction    Career plan
+-----  ----------  --------  ------------  ---------  ----------------  -------------
+    1  s001        Tokyo               60     $1,000    Very satisfied     Employment
+    2  s002        Saitama             90       $300    Very satisfied  Further study
+    3  s003        Tokyo               70     $3,000    Very satisfied  Further study
+    4  s004        Kanagawa            65     $5,000    Very satisfied     Employment
+    5  s005        Tokyo                5       $300       Unsatisfied     Employment
+    6  s006        Tokyo               15     $3,000  Very unsatisfied  Further study
+    7  s007        Chiba               30    $10,000  Very unsatisfied          Other
+    8  s008        Kanagawa            80    $15,000  Very unsatisfied          Other
+    9  s009        Other              105     $2,000           Neutral     Employment
+   10  s010        Saitama             55     $5,000       Unsatisfied     Employment
+   11  s011        Saitama             60    $20,000           Neutral          Other
+   12  s012        Gunma              100     $8,000    Very satisfied     Employment
+   13  s013        Tochigi            100     $3,000           Neutral          Other
+   14  s014        Other               90    $13,000         Satisfied     Employment
+   15  s015        Tokyo               50       $500    Very satisfied     Employment
+   16  k021        Tokyo               40     $5,000         Satisfied  Further study
+   17  k022        Tokyo               45     $5,000       Unsatisfied  Further study
+   18  k023        Tochigi            105    $13,000           Neutral          Other
+   19  k024        Chiba               60    $10,000    Very satisfied     Employment
+   20  k025        Other               90     $2,000           Neutral     Employment
+   21  k026        Tokyo               30     $4,000       Unsatisfied  Further study
+   22  s103        Kanagawa            45    $20,000         Satisfied       Teaching
+   23  s104        Kanagawa            35    $30,000           Neutral          Other
+   24  s105        Saitama             60    $45,000       Unsatisfied     Employment
+   25  s106        Tokyo               10     $5,000         Satisfied  Further study
+

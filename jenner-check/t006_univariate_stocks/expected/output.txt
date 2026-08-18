@@ -1,0 +1,116 @@
+                                                    return Histogram
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  log_return
+
+                                                        Moments
+
+N                                 99    Sum Weights                       99
+Mean                        0.001997    Sum Observations            0.197712
+Std Deviation               0.026580    Variance                    0.000707
+Skewness                   -0.019164    Kurtosis                   -0.599125
+Uncorrected SS              0.069634    Corrected SS                0.069239
+Coeff Variation          1330.960170    Std Error Mean              0.002671
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.001997  Std Deviation  0.026580
+Median    -0.002122  Variance       0.000707
+Mode              .  Range          0.126850
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.069199
+1%          -0.069199
+5%          -0.040459
+10%         -0.031110
+25% Q1      -0.017105
+50% Median  -0.002122
+75% Q3       0.024411
+90%          0.034336
+95%          0.044801
+99%          0.057651
+100% Max     0.057651
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-0.069199        92  0.044801        84
+-0.048323        64  0.047544        51
+-0.046393        24  0.047686        28
+-0.045304        29  0.054777        16
+-0.040459         2  0.057651        43
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  0.747571    Pr > |t|    0.4565
+                                    Sign           M      -4.5    Pr >= |M|   0.4215
+                                    Signed Rank    S       205    Pr >= |S|   0.4771
+
+                                                    Return Q-Q Plot
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  log_return
+
+                                                        Moments
+
+N                                 99    Sum Weights                       99
+Mean                        0.001997    Sum Observations            0.197712
+Std Deviation               0.026580    Variance                    0.000707
+Skewness                   -0.019164    Kurtosis                   -0.599125
+Uncorrected SS              0.069634    Corrected SS                0.069239
+Coeff Variation          1330.960170    Std Error Mean              0.002671
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.001997  Std Deviation  0.026580
+Median    -0.002122  Variance       0.000707
+Mode              .  Range          0.126850
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.069199
+1%          -0.069199
+5%          -0.040459
+10%         -0.031110
+25% Q1      -0.017105
+50% Median  -0.002122
+75% Q3       0.024411
+90%          0.034336
+95%          0.044801
+99%          0.057651
+100% Max     0.057651
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-0.069199        92  0.044801        84
+-0.048323        64  0.047544        51
+-0.046393        24  0.047686        28
+-0.045304        29  0.054777        16
+-0.040459         2  0.057651        43
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  0.747571    Pr > |t|    0.4565
+                                    Sign           M      -4.5    Pr >= |M|   0.4215
+                                    Signed Rank    S       205    Pr >= |S|   0.4771
+

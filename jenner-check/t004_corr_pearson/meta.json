@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_pearson",
+  "source_file": "Correlation",
+  "source_blob_sha": "bc67f7cb305a67edddd1292b97aa95ca4f265c53",
+  "source_commit": "e3ceec722e45aa70e1c923892284d8635dfc8990",
+  "notes": "Repo's Correlation snippet: PROC SQL pulls Invoice/EngineSize from sashelp.cars, then PROC CORR reports Pearson, Spearman, and Kendall coefficients. Added an explicit DATA= on the CORR statement. Dropped the trailing 'rank' keyword from the source's PROC CORR statement (pearson spearman kendall rank) -- RANK is not a documented PROC CORR correlation-type option per the SAS 9.4 Procedures Guide, so it looks like a stray/invented token in the original snippet rather than something to reproduce."
+}
